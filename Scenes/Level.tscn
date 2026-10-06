@@ -1,18 +1,28 @@
 [gd_scene format=3 uid="uid://c8eknqr4wa1oq"]
 
+[ext_resource type="PackedScene" uid="uid://baeg3i4x10kcv" path="res://Scenes/moving_platform.tscn" id="1_8rbpu"]
 [ext_resource type="PackedScene" uid="uid://jcr0xjjspfmg" path="res://Scenes/floor.tscn" id="1_vsvp5"]
 [ext_resource type="PackedScene" uid="uid://dhn3bc0moom6r" path="res://Scenes/player.tscn" id="2_8rbpu"]
 
 [node name="Level" type="Node2D" unique_id=1763472531]
 
+[node name="MovingPlatform" parent="." unique_id=111907996 instance=ExtResource("1_8rbpu")]
+position = Vector2(742, 559)
+
 [node name="Floor3" parent="." unique_id=623846022 instance=ExtResource("1_vsvp5")]
-position = Vector2(258, 457)
+position = Vector2(210, 483)
 
 [node name="Floor2" parent="." unique_id=788665437 instance=ExtResource("1_vsvp5")]
-position = Vector2(-123, 456)
+position = Vector2(-172, 482)
 
 [node name="Floor" parent="." unique_id=1052663712 instance=ExtResource("1_vsvp5")]
-position = Vector2(636, 455)
+position = Vector2(972, 476)
 
 [node name="Player" parent="." unique_id=1267222759 instance=ExtResource("2_8rbpu")]
 position = Vector2(189, 80)
+
+[node name="Marker2DStart" type="Marker2D" parent="." unique_id=941134416]
+position = Vector2(742, 583)
+
+[node name="Marker2DEnd" type="Marker2D" parent="." unique_id=1061976262]
+position = Vector2(742, 65)
