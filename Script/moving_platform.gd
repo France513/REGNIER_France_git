@@ -21,7 +21,13 @@ func _ready() -> void:
 	pass # Replace with function body.
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+#!différence entre _process(delta) et _physics_process(delta) : La première est appelée à chaque image affichée (fps). Sa fréquence dépend des perfs du jeu et peut varier.
+#On l'utlise princip. pour les éléments qui ne nécessite pas de calculs physiques : effets visuels, interfaces, animations,...
+
+#La deuxième est appelée à intervalles régulier(60x/sec par défaut), indépendamment des FPS.
+#On l'utilise pour les déplacements physique, la gravité et les collisions. 
+
+func _physics_process(delta: float) -> void:
 
 	#La plateforme monte - plus utilisé car on utilise les target
 	#position = position + position_linear_mvt * delta
