@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://d0ffy4k8euyig"]
+
+[ext_resource type="Script" uid="uid://b084ieqt1cffh" path="res://Script/player_2.gd" id="1_5fhls"]
+[ext_resource type="Texture2D" uid="uid://dd106rjt2hvpc" path="res://Assets/Character2/bunny2_ready.png" id="2_8sl0u"]
+[ext_resource type="Texture2D" uid="uid://c2yql53mwvrb6" path="res://Assets/Character2/bunny2_jump.png" id="3_xrga1"]
+[ext_resource type="Texture2D" uid="uid://blb8y21nyth7e" path="res://Assets/Character2/bunny2_walk2.png" id="4_o6vle"]
+[ext_resource type="Texture2D" uid="uid://cl76wyn8ng0eh" path="res://Assets/Character2/bunny2_walk1.png" id="5_nqlr8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8sl0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xrga1")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_o6vle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_nqlr8")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 29.0
+height = 80.0
+
+[node name="Player2" type="CharacterBody2D" unique_id=246026359]
+script = ExtResource("1_5fhls")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1263897000]
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"up"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1031874090]
+position = Vector2(0, 13)
+shape = SubResource("CapsuleShape2D_g4v7s")
