@@ -6,6 +6,9 @@ var screen_size #taille de la fenetre de jeu
 
 const JUMP_VELOCITY = -400.0
 
+# definit la variable musique 
+@onready var jump_player: AudioStreamPlayer2D = $JumpSound
+
 #physic process : fct native appelée auto à chaque mise à jour physique (+- 60x/s)
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -15,7 +18,6 @@ func _physics_process(delta: float) -> void:
 		#Dans ce projet, la gravité agit principalement sur velocity.y donc la vitesse verticale
 		velocity += get_gravity() * delta
 		$AnimatedSprite2D.play("up")
-		
 
 	# Handle jump.
 	if Input.is_action_just_pressed("move_up") and is_on_floor():
@@ -40,6 +42,9 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 		#On arrete l'input de l'animationSprite2D
 		$AnimatedSprite2D.stop()
+	
+	if (Input.is_action_just_pressed("Sound_jump")):
+		jump_player.play()
 
 	#Utiliser la vitesse (velocity) pour déplacer réellement le personnage. Natif et liée à characterBody2D
 	#Permet de : Déplacer, gérer les collisions, faire glisser sur les surfaces, déterminer si le perso touche le sol,...

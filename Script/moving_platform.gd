@@ -7,7 +7,7 @@ extends AnimatableBody2D
 @onready var targetB: Marker2D = $"../Marker2DEnd"
 
 
-var linear_speed : float = 200
+@export var linear_speed : float = 200
 
 var platform_direction_normali : Vector2 = Vector2 (0,0)
 

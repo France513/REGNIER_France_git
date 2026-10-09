@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dp1kricoa7w3r"
-path="res://.godot/imported/bunny1_ready.png-fdc46b64be18ec40cfb1f5cf2d88d2f7.ctex"
+uid="uid://blb8y21nyth7e"
+path="res://.godot/imported/bunny2_walk2.png-411c2753de286aa1b4c3badc3e826a03.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Character1/bunny1_ready.png"
-dest_files=["res://.godot/imported/bunny1_ready.png-fdc46b64be18ec40cfb1f5cf2d88d2f7.ctex"]
+source_file="res://Assets/Images/Character2/bunny2_walk2.png"
+dest_files=["res://.godot/imported/bunny2_walk2.png-411c2753de286aa1b4c3badc3e826a03.ctex"]
 
 [params]
 
