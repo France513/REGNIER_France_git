@@ -37,6 +37,7 @@ radius = 29.0
 height = 80.0
 
 [node name="Player2" type="CharacterBody2D" unique_id=246026359]
+platform_on_leave = 2
 script = ExtResource("1_5fhls")
 
 [node name="JumpSound" type="AudioStreamPlayer2D" parent="." unique_id=400183032]
@@ -53,6 +54,7 @@ position = Vector2(0, 13)
 shape = SubResource("CapsuleShape2D_g4v7s")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1818545164]
-offset = Vector2(0, -180)
+offset = Vector2(0, -200)
+zoom = Vector2(0.65, 0.65)
 position_smoothing_enabled = true
 drag_horizontal_enabled = true

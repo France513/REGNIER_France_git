@@ -55,3 +55,4 @@ Sound_jump={
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+environment/defaults/default_clear_color=Color(0.84705883, 0.9490196, 0.9882353, 1)

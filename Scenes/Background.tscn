@@ -5,22 +5,28 @@
 [ext_resource type="Texture2D" uid="uid://iqi7vuycujw8" path="res://Assets/Images/Background/houseAlt1.png" id="3_lf6h2"]
 [ext_resource type="Texture2D" uid="uid://b1xdi8yp30oxi" path="res://Assets/Images/Background/mountains.png" id="4_laxsj"]
 [ext_resource type="Texture2D" uid="uid://0jv5r0fnog33" path="res://Assets/Images/Background/backgroundEmpty.png" id="5_etw40"]
+[ext_resource type="Texture2D" uid="uid://1vohl58kdjjb" path="res://Assets/Images/Background/bg_layer2.png" id="6_27ak2"]
+[ext_resource type="Texture2D" uid="uid://dfw7b5wyvn8mf" path="res://Assets/Images/Background/treeLong.png" id="7_7kl6s"]
+[ext_resource type="Texture2D" uid="uid://djns0imvyjh7g" path="res://Assets/Images/Background/cloud2.png" id="8_hcp8y"]
 
 [node name="Background" type="Node2D" unique_id=100948248]
 
 [node name="Parallax2D2" type="Parallax2D" parent="." unique_id=2009871327]
 modulate = Color(0.14117648, 0.6901961, 0.23137255, 1)
 z_index = -10
+scroll_scale = Vector2(0.8, 1)
 scroll_offset = Vector2(500, 0)
 repeat_size = Vector2(2048, 0)
-repeat_times = 5
+repeat_times = 8
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D2" unique_id=679290933]
 modulate = Color(0.6084388, 0.80513245, 0.80458, 1)
+position = Vector2(4116, 0)
 texture = ExtResource("1_lf6h2")
 
 [node name="Parallax2D3" type="Parallax2D" parent="." unique_id=681688562]
 z_index = -20
+scroll_scale = Vector2(0.65, 1)
 
 [node name="House" type="Sprite2D" parent="Parallax2D3" unique_id=1306886921]
 position = Vector2(-1808, 408)
@@ -30,30 +36,62 @@ texture = ExtResource("3_lf6h2")
 z_index = -30
 scroll_scale = Vector2(0.3, 1)
 repeat_size = Vector2(400, 0)
-repeat_times = 20
+repeat_times = 40
 
 [node name="Cloud" type="Sprite2D" parent="Parallax2D" unique_id=1493599208]
-position = Vector2(-2288, 224.00005)
+z_index = -30
+position = Vector2(1712, 280)
 scale = Vector2(0.7397959, 0.8653848)
 texture = ExtResource("3_laxsj")
 
 [node name="Parallax2D4" type="Parallax2D" parent="." unique_id=1630820576]
-scroll_scale = Vector2(0.8, 1)
+scroll_scale = Vector2(0.6, 1)
 repeat_size = Vector2(400, 0)
-repeat_times = 20
+repeat_times = 60
 
 [node name="Mountains" type="Sprite2D" parent="Parallax2D4" unique_id=2017453180]
 modulate = Color(0.7408509, 0.8563744, 0.76272583, 1)
 z_index = -30
-position = Vector2(-2128, 376)
+position = Vector2(5864, 456)
 texture = ExtResource("4_laxsj")
 
 [node name="Parallax2D5" type="Parallax2D" parent="." unique_id=1217360403]
 scroll_scale = Vector2(0.1, 1)
 repeat_size = Vector2(1024, 0)
-repeat_times = 12
+repeat_times = 20
 
 [node name="Sky" type="Sprite2D" parent="Parallax2D5" unique_id=499767059]
 z_index = -100
-position = Vector2(-8, 88)
+position = Vector2(4096, 88)
 texture = ExtResource("5_etw40")
+
+[node name="Parallax2D6" type="Parallax2D" parent="." unique_id=161572795]
+repeat_size = Vector2(2048, 0)
+repeat_times = 8
+
+[node name="Front_Cloud" type="Sprite2D" parent="Parallax2D6" unique_id=309551192]
+position = Vector2(2536, 1024)
+texture = ExtResource("6_27ak2")
+
+[node name="Parallax2D7" type="Parallax2D" parent="." unique_id=2051988979]
+scroll_scale = Vector2(0.85, 1)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Parallax2D7" unique_id=48024006]
+z_index = -10
+position = Vector2(192.00002, 288)
+scale = Vector2(2.3682697, 1.8368585)
+texture = ExtResource("7_7kl6s")
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D7" unique_id=122256803]
+z_index = -10
+position = Vector2(-1880.0001, 280)
+scale = Vector2(2.5487804, 1.8815261)
+texture = ExtResource("7_7kl6s")
+
+[node name="Parallax2D8" type="Parallax2D" parent="." unique_id=641500585]
+scroll_scale = Vector2(0.8, 1)
+
+[node name="Node2D" type="Sprite2D" parent="Parallax2D8" unique_id=1938923363]
+z_index = -15
+position = Vector2(-576, 296)
+texture = ExtResource("8_hcp8y")

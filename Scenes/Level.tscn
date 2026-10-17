@@ -4,6 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://jcr0xjjspfmg" path="res://Scenes/floor.tscn" id="1_vsvp5"]
 [ext_resource type="PackedScene" uid="uid://brek3p1suxw5k" path="res://Scenes/moving_platform_group.tscn" id="3_8rbpu"]
 [ext_resource type="PackedScene" uid="uid://d2eunnsep38to" path="res://Scenes/Background.tscn" id="4_fuudy"]
+[ext_resource type="PackedScene" uid="uid://dbkpnqmc130pf" path="res://Scenes/DeathZone.tscn" id="5_xylue"]
+[ext_resource type="PackedScene" uid="uid://7ibfn0wupxsc" path="res://Scenes/Spike.tscn" id="6_tj5wv"]
+[ext_resource type="PackedScene" uid="uid://pvjnob6x77cq" path="res://Scenes/Block.tscn" id="7_ienac"]
+[ext_resource type="AudioStream" uid="uid://duvpxygv8pqlf" path="res://Assets/Sounds/Project_36.wav" id="8_5rrr5"]
 
 [node name="Level" type="Node2D" unique_id=1763472531]
 
@@ -29,7 +33,16 @@ position = Vector2(1128, 200)
 position = Vector2(1880, 200)
 
 [node name="MovingPlatform" parent="MovingPlatformGroup1" index="2" unique_id=111907996]
-linear_speed = 500.0
+linear_speed = 350.0
+
+[node name="Floor" parent="MovingPlatformGroup1" unique_id=2145041540 instance=ExtResource("1_vsvp5")]
+position = Vector2(1128, 0)
+
+[node name="MovingPlatformGroup2" parent="." unique_id=1112259159 instance=ExtResource("3_8rbpu")]
+position = Vector2(3384, 200)
+
+[node name="Marker2DEnd" parent="MovingPlatformGroup2" index="0" unique_id=1924528320]
+position = Vector2(600, 0)
 
 [node name="Floor5" parent="." unique_id=563211394 instance=ExtResource("1_vsvp5")]
 position = Vector2(2256, 200)
@@ -37,4 +50,28 @@ position = Vector2(2256, 200)
 [node name="Background" parent="." unique_id=100948248 instance=ExtResource("4_fuudy")]
 position = Vector2(2384, -458)
 
+[node name="DeathZone" parent="." unique_id=500457887 instance=ExtResource("5_xylue")]
+position = Vector2(-896, 664)
+
+[node name="Spike" parent="." unique_id=1856351582 instance=ExtResource("6_tj5wv")]
+position = Vector2(2632, 200)
+
+[node name="Block" parent="." unique_id=528261067 instance=ExtResource("7_ienac")]
+position = Vector2(2616, 32)
+
+[node name="BackgroungMusic" type="AudioStreamPlayer" parent="." unique_id=689128086]
+stream = ExtResource("8_5rrr5")
+autoplay = true
+
+[node name="MovingPlatformGroup3" parent="." unique_id=2084178886 instance=ExtResource("3_8rbpu")]
+position = Vector2(4337, 197)
+
+[node name="Marker2DEnd" parent="MovingPlatformGroup3" index="0" unique_id=1924528320]
+position = Vector2(600, 0)
+
+[node name="MovingPlatform" parent="MovingPlatformGroup3" index="2" unique_id=111907996]
+linear_speed = 350.0
+
 [editable path="MovingPlatformGroup1"]
+[editable path="MovingPlatformGroup2"]
+[editable path="MovingPlatformGroup3"]

@@ -4,7 +4,7 @@ extends CharacterBody2D
 const SPEED = 500.0 #vitesse du personnage
 var screen_size #taille de la fenetre de jeu 
 
-const JUMP_VELOCITY = -400.0
+const JUMP_VELOCITY = -450.0
 
 # definit la variable musique 
 @onready var jump_player: AudioStreamPlayer2D = $JumpSound

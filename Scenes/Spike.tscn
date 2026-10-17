@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://7ibfn0wupxsc"]
+
+[ext_resource type="Script" uid="uid://cubcg8ffbcbl5" path="res://Script/spike.gd" id="1_n83sx"]
+[ext_resource type="Texture2D" uid="uid://tf1cmltlhqm0" path="res://Assets/Images/Floor/ground_grass.png" id="2_gt2xr"]
+[ext_resource type="Texture2D" uid="uid://cxsnac6i1gw1v" path="res://Assets/Images/Floor/spikes_top.png" id="3_hxkth"]
+[ext_resource type="PackedScene" uid="uid://dbkpnqmc130pf" path="res://Scenes/DeathZone.tscn" id="4_gt2xr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(353, 30.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hxkth"]
+size = Vector2(371, 152)
+
+[node name="Spike" type="StaticBody2D" unique_id=1410090256]
+script = ExtResource("1_n83sx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=888483158]
+texture = ExtResource("2_gt2xr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1584898080]
+position = Vector2(0, -72.75)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="SpikesTop" type="Sprite2D" parent="." unique_id=960401817]
+position = Vector2(-136, -72)
+scale = Vector2(0.92631567, 0.9528302)
+texture = ExtResource("3_hxkth")
+
+[node name="SpikesTop3" type="Sprite2D" parent="SpikesTop" unique_id=1470399695]
+position = Vector2(287.99994, 0)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("3_hxkth")
+
+[node name="SpikesTop" type="Sprite2D" parent="SpikesTop" unique_id=1933948966]
+position = Vector2(95.99994, 0)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("3_hxkth")
+
+[node name="SpikesTop2" type="Sprite2D" parent="SpikesTop" unique_id=928928675]
+position = Vector2(192, 0)
+texture = ExtResource("3_hxkth")
+
+[node name="DeathZone" parent="." unique_id=500457887 instance=ExtResource("4_gt2xr")]
+position = Vector2(-88, 344)
+
+[node name="CollisionShape2D" parent="DeathZone" index="0" unique_id=1748453579]
+position = Vector2(86.5, -372)
+shape = SubResource("RectangleShape2D_hxkth")
+
+[editable path="DeathZone"]
