@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ca64rovbluex0"]
+
+[ext_resource type="PackedScene" uid="uid://ra0ek025fsub" path="res://Scenes/Kill_Block.tscn" id="1_ldoka"]
+
+[node name="SpikePlatformGroupe" type="Node2D" unique_id=244741309]
+
+[node name="MarkerSpike2DStart" type="Marker2D" parent="." unique_id=1211362156]
+
+[node name="MarkerSpike2DEnd" type="Marker2D" parent="." unique_id=1548208747]
+position = Vector2(0, -300)
+
+[node name="KillBlock" parent="." unique_id=466464919 instance=ExtResource("1_ldoka")]

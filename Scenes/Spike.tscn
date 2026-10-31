@@ -12,6 +12,7 @@ size = Vector2(353, 30.5)
 size = Vector2(371, 152)
 
 [node name="Spike" type="StaticBody2D" unique_id=1410090256]
+z_index = 1
 script = ExtResource("1_n83sx")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=888483158]

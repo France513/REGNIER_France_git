@@ -1,3 +1,57 @@
 [gd_scene format=3 uid="uid://ra0ek025fsub"]
 
-[node name="KillBlock" type="StaticBody2D" unique_id=1982386036]
+[ext_resource type="Script" uid="uid://btgbmvi6absdh" path="res://Script/kill_block.gd" id="1_gwokc"]
+[ext_resource type="Texture2D" uid="uid://dux1o5hyosr3j" path="res://Assets/Images/Floor/ground_grass_broken.png" id="1_im6d0"]
+[ext_resource type="Texture2D" uid="uid://cxsnac6i1gw1v" path="res://Assets/Images/Floor/spikes_top.png" id="3_qeahc"]
+[ext_resource type="PackedScene" uid="uid://dbkpnqmc130pf" path="res://Scenes/DeathZone.tscn" id="4_gwokc"]
+[ext_resource type="Script" uid="uid://dsugubpcbqmgr" path="res://Script/spike_1.gd" id="4_qeahc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(371, 90)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hytf7"]
+size = Vector2(268.75003, 51.750095)
+
+[node name="KillBlock" type="AnimatableBody2D" unique_id=466464919]
+script = ExtResource("1_gwokc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=987406097]
+position = Vector2(-0.5, -4)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Platform" type="Sprite2D" parent="." unique_id=491768522]
+z_index = 1
+texture = ExtResource("1_im6d0")
+
+[node name="Spike1" type="Sprite2D" parent="." unique_id=1080042578 node_paths=PackedStringArray("zone")]
+position = Vector2(-93, -72)
+texture = ExtResource("3_qeahc")
+script = ExtResource("4_qeahc")
+zone = [NodePath("../Up"), NodePath("../Down")]
+
+[node name="DeathZone" parent="Spike1" unique_id=500457887 instance=ExtResource("4_gwokc")]
+position = Vector2(100.00001, 343.99997)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="CollisionShape2D" parent="Spike1/DeathZone" index="0" unique_id=1748453579]
+position = Vector2(-5.374987, -345.1249)
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_hytf7")
+
+[node name="Spike2" type="Sprite2D" parent="Spike1" unique_id=1579841353]
+position = Vector2(95, 0)
+texture = ExtResource("3_qeahc")
+
+[node name="Spike3" type="Sprite2D" parent="Spike1" unique_id=935860418]
+position = Vector2(188, 0)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("3_qeahc")
+
+[node name="Down" type="Marker2D" parent="." unique_id=664823757]
+position = Vector2(-93, 10)
+
+[node name="Up" type="Marker2D" parent="." unique_id=1379821231]
+position = Vector2(-93, -78)
+scale = Vector2(0.99999994, 0.99999994)
+
+[editable path="Spike1/DeathZone"]

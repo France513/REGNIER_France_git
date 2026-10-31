@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://7ibfn0wupxsc" path="res://Scenes/Spike.tscn" id="6_tj5wv"]
 [ext_resource type="PackedScene" uid="uid://pvjnob6x77cq" path="res://Scenes/Block.tscn" id="7_ienac"]
 [ext_resource type="AudioStream" uid="uid://duvpxygv8pqlf" path="res://Assets/Sounds/Project_36.wav" id="8_5rrr5"]
+[ext_resource type="PackedScene" uid="uid://ca64rovbluex0" path="res://Scenes/Spike_platform_groupe.tscn" id="9_or7tv"]
 
 [node name="Level" type="Node2D" unique_id=1763472531]
 
@@ -57,7 +58,7 @@ position = Vector2(-896, 664)
 position = Vector2(2632, 200)
 
 [node name="Block" parent="." unique_id=528261067 instance=ExtResource("7_ienac")]
-position = Vector2(2616, 32)
+position = Vector2(2616, 40)
 
 [node name="BackgroungMusic" type="AudioStreamPlayer" parent="." unique_id=689128086]
 stream = ExtResource("8_5rrr5")
@@ -72,6 +73,19 @@ position = Vector2(600, 0)
 [node name="MovingPlatform" parent="MovingPlatformGroup3" index="2" unique_id=111907996]
 linear_speed = 350.0
 
+[node name="SpikePlatformGroupe" parent="." unique_id=244741309 instance=ExtResource("9_or7tv")]
+position = Vector2(-379, 197)
+
+[node name="MarkerSpike2DStart" parent="SpikePlatformGroupe" index="0" unique_id=1211362156]
+position = Vector2(5563, 0)
+
+[node name="MarkerSpike2DEnd" parent="SpikePlatformGroupe" index="1" unique_id=1548208747]
+position = Vector2(5553, -200)
+
+[node name="KillBlock" parent="SpikePlatformGroupe" index="2" unique_id=466464919]
+position = Vector2(5563, 0)
+
 [editable path="MovingPlatformGroup1"]
 [editable path="MovingPlatformGroup2"]
 [editable path="MovingPlatformGroup3"]
+[editable path="SpikePlatformGroupe"]
