@@ -36,7 +36,7 @@ animations = [{
 radius = 29.0
 height = 80.0
 
-[node name="Player2" type="CharacterBody2D" unique_id=246026359]
+[node name="Player2" type="CharacterBody2D" unique_id=246026359 groups=["Player2"]]
 platform_on_leave = 2
 script = ExtResource("1_5fhls")
 

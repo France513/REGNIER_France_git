@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 500.0 #vitesse du personnage
+var SPEED = 500.0 #vitesse du personnage
 var screen_size #taille de la fenetre de jeu 
 
 const JUMP_VELOCITY = -450.0

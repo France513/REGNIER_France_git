@@ -9,6 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://pvjnob6x77cq" path="res://Scenes/Block.tscn" id="7_ienac"]
 [ext_resource type="AudioStream" uid="uid://duvpxygv8pqlf" path="res://Assets/Sounds/Project_36.wav" id="8_5rrr5"]
 [ext_resource type="PackedScene" uid="uid://ca64rovbluex0" path="res://Scenes/Spike_platform_groupe.tscn" id="9_or7tv"]
+[ext_resource type="PackedScene" uid="uid://3vlpbsuoxl48" path="res://Scenes/SnowFloor.tscn" id="10_133si"]
+[ext_resource type="PackedScene" uid="uid://cdco5rryco21i" path="res://Scenes/EndCarrot.tscn" id="11_esopp"]
 
 [node name="Level" type="Node2D" unique_id=1763472531]
 
@@ -68,13 +70,13 @@ autoplay = true
 position = Vector2(4337, 197)
 
 [node name="Marker2DEnd" parent="MovingPlatformGroup3" index="0" unique_id=1924528320]
-position = Vector2(600, 0)
+position = Vector2(550, 0)
 
 [node name="MovingPlatform" parent="MovingPlatformGroup3" index="2" unique_id=111907996]
 linear_speed = 350.0
 
 [node name="SpikePlatformGroupe" parent="." unique_id=244741309 instance=ExtResource("9_or7tv")]
-position = Vector2(-379, 197)
+position = Vector2(-300, 197)
 
 [node name="MarkerSpike2DStart" parent="SpikePlatformGroupe" index="0" unique_id=1211362156]
 position = Vector2(5563, 0)
@@ -85,7 +87,38 @@ position = Vector2(5553, -200)
 [node name="KillBlock" parent="SpikePlatformGroupe" index="2" unique_id=466464919]
 position = Vector2(5563, 0)
 
+[node name="Floor6" parent="." unique_id=664551055 instance=ExtResource("1_vsvp5")]
+position = Vector2(5643, 200)
+
+[node name="SpikePlatformGroupe2" parent="." unique_id=2025454540 instance=ExtResource("9_or7tv")]
+position = Vector2(6508, 200)
+
+[node name="KillBlock" parent="SpikePlatformGroupe2" index="2" unique_id=466464919]
+linear_speed = 0.0
+
+[node name="Floor7" parent="." unique_id=477024708 instance=ExtResource("10_133si")]
+position = Vector2(6127, 200)
+
+[node name="Floor8" parent="." unique_id=392761103 instance=ExtResource("10_133si")]
+position = Vector2(6888, 200)
+
+[node name="Floor9" parent="." unique_id=1558310904 instance=ExtResource("10_133si")]
+position = Vector2(7267, 200)
+
+[node name="Floor10" parent="." unique_id=318709300 instance=ExtResource("10_133si")]
+position = Vector2(7647, 200)
+
+[node name="Floor11" parent="." unique_id=1277736497 instance=ExtResource("10_133si")]
+position = Vector2(8077, 90)
+
+[node name="Floor12" parent="." unique_id=1722235646 instance=ExtResource("10_133si")]
+position = Vector2(8507, -20)
+
+[node name="EndCarrot" parent="." unique_id=843693216 instance=ExtResource("11_esopp")]
+position = Vector2(8908, -261)
+
 [editable path="MovingPlatformGroup1"]
 [editable path="MovingPlatformGroup2"]
 [editable path="MovingPlatformGroup3"]
 [editable path="SpikePlatformGroupe"]
+[editable path="SpikePlatformGroupe2"]

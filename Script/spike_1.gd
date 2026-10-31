@@ -1,6 +1,6 @@
 extends Sprite2D
 
-var speed : int = 80
+var speed : int = 50
 
 
 var index : int = 0

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://3vlpbsuoxl48"]
+
+[ext_resource type="Script" uid="uid://b1ckoqxww0jiu" path="res://Script/snow_floor.gd" id="1_r12yy"]
+[ext_resource type="Texture2D" uid="uid://cfvme7huv6nx2" path="res://Assets/Images/Floor/ground_snow.png" id="2_vylpl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(377.5, 93.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(373, 39)
+
+[node name="Floor" type="StaticBody2D" unique_id=623846022]
+script = ExtResource("1_r12yy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=346600749]
+texture = ExtResource("2_vylpl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=343873828]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="SnowArea2D" type="Area2D" parent="." unique_id=1202237793]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SnowArea2D" unique_id=700358235]
+position = Vector2(-1, -30)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[connection signal="body_entered" from="SnowArea2D" to="." method="_on_snow_area_2d_body_entered"]
+[connection signal="body_exited" from="SnowArea2D" to="." method="_on_snow_area_2d_body_exited"]
