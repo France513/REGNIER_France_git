@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cdco5rryco21i"]
 
+[ext_resource type="Script" uid="uid://lfl1mliibjyh" path="res://Script/end_carrot.gd" id="1_how30"]
 [ext_resource type="Texture2D" uid="uid://dm3snwl05dmmk" path="res://Assets/Images/Floor/carrot.png" id="1_p0etx"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
@@ -7,7 +8,8 @@ custom_solver_bias = 0.493
 radius = 36.0
 height = 102.0
 
-[node name="EndCarrot" type="StaticBody2D" unique_id=843693216]
+[node name="EndCarrot" type="Area2D" unique_id=873966356]
+script = ExtResource("1_how30")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1900564652]
 position = Vector2(1.0000011, 1.999999)
@@ -18,3 +20,5 @@ texture = ExtResource("1_p0etx")
 position = Vector2(5, 5.000004)
 rotation = -0.7225663
 shape = SubResource("CapsuleShape2D_yf5fn")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

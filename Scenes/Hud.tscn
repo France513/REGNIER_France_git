@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://rcpcapn1px6b"]
+
+[ext_resource type="Script" uid="uid://cgyr5ximtu4ul" path="res://Script/hud.gd" id="1_chfh5"]
+
+[node name="Hud" type="CanvasLayer" unique_id=802419181]
+script = ExtResource("1_chfh5")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1610211540]
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0.1955451, 0.1955451, 0.19554508, 1)
+theme_override_font_sizes/font_size = 64
+text = "0"
+
+[node name="Message" type="Label" parent="." unique_id=447156858]
+visible = false
+offset_left = 876.0
+offset_top = 2.0
+offset_right = 1144.0
+offset_bottom = 181.0
+theme_override_colors/font_color = Color(0.038397167, 0.038397167, 0.03839716, 1)
+theme_override_font_sizes/font_size = 64
+text = "->"
+
+[node name="StartButton" type="Button" parent="." unique_id=1004990310]
+visible = false
+offset_left = 373.0
+offset_top = 334.0
+offset_right = 510.0
+offset_bottom = 430.0
+theme_override_font_sizes/font_size = 64
+text = "Start
+
+"

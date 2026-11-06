@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://c8eknqr4wa1oq"]
+
+[ext_resource type="Script" uid="uid://dgv3cuw77b362" path="res://Script/level.gd" id="1_b10nm"]
+[ext_resource type="PackedScene" uid="uid://d0ffy4k8euyig" path="res://Scenes/player2.tscn" id="1_fuudy"]
+[ext_resource type="PackedScene" uid="uid://jcr0xjjspfmg" path="res://Scenes/floor.tscn" id="1_vsvp5"]
+[ext_resource type="PackedScene" uid="uid://brek3p1suxw5k" path="res://Scenes/moving_platform_group.tscn" id="3_8rbpu"]
+[ext_resource type="PackedScene" uid="uid://d2eunnsep38to" path="res://Scenes/Background.tscn" id="4_fuudy"]
+[ext_resource type="PackedScene" uid="uid://dbkpnqmc130pf" path="res://Scenes/DeathZone.tscn" id="5_xylue"]
+[ext_resource type="PackedScene" uid="uid://7ibfn0wupxsc" path="res://Scenes/Spike.tscn" id="6_tj5wv"]
+[ext_resource type="PackedScene" uid="uid://pvjnob6x77cq" path="res://Scenes/Block.tscn" id="7_ienac"]
+[ext_resource type="AudioStream" uid="uid://duvpxygv8pqlf" path="res://Assets/Sounds/Project_36.wav" id="8_5rrr5"]
+[ext_resource type="PackedScene" uid="uid://ca64rovbluex0" path="res://Scenes/Spike_platform_groupe.tscn" id="9_or7tv"]
+[ext_resource type="PackedScene" uid="uid://3vlpbsuoxl48" path="res://Scenes/SnowFloor.tscn" id="10_133si"]
+[ext_resource type="PackedScene" uid="uid://cdco5rryco21i" path="res://Scenes/EndCarrot.tscn" id="11_esopp"]
+[ext_resource type="PackedScene" uid="uid://rcpcapn1px6b" path="res://Scenes/Hud.tscn" id="13_fhlu0"]
+
+[node name="Level" type="Node2D" unique_id=1763472531]
+script = ExtResource("1_b10nm")
+
+[node name="Player2" parent="." unique_id=246026359 instance=ExtResource("1_fuudy")]
+position = Vector2(-144, 104)
+
+[node name="Floor3" parent="." unique_id=623846022 instance=ExtResource("1_vsvp5")]
+position = Vector2(376, 200)
+
+[node name="Floor2" parent="." unique_id=788665437 instance=ExtResource("1_vsvp5")]
+position = Vector2(0, 200)
+
+[node name="Floor" parent="." unique_id=1052663712 instance=ExtResource("1_vsvp5")]
+position = Vector2(752, 200)
+
+[node name="Floor4" parent="." unique_id=209942395 instance=ExtResource("1_vsvp5")]
+position = Vector2(1504, 200)
+
+[node name="MovingPlatformGroup" parent="." unique_id=906537930 instance=ExtResource("3_8rbpu")]
+position = Vector2(1128, 200)
+
+[node name="MovingPlatformGroup1" parent="." unique_id=100194995 instance=ExtResource("3_8rbpu")]
+position = Vector2(1880, 200)
+
+[node name="MovingPlatform" parent="MovingPlatformGroup1" index="2" unique_id=111907996]
+linear_speed = 350.0
+
+[node name="Floor" parent="MovingPlatformGroup1" unique_id=2145041540 instance=ExtResource("1_vsvp5")]
+position = Vector2(1128, 0)
+
+[node name="MovingPlatformGroup2" parent="." unique_id=1112259159 instance=ExtResource("3_8rbpu")]
+position = Vector2(3384, 200)
+
+[node name="Marker2DEnd" parent="MovingPlatformGroup2" index="0" unique_id=1924528320]
+position = Vector2(600, 0)
+
+[node name="Floor5" parent="." unique_id=563211394 instance=ExtResource("1_vsvp5")]
+position = Vector2(2256, 200)
+
+[node name="Background" parent="." unique_id=100948248 instance=ExtResource("4_fuudy")]
+position = Vector2(2384, -458)
+
+[node name="DeathZone" parent="." unique_id=500457887 instance=ExtResource("5_xylue")]
+position = Vector2(-896, 662)
+
+[node name="Spike" parent="." unique_id=1856351582 instance=ExtResource("6_tj5wv")]
+position = Vector2(2632, 200)
+
+[node name="Block" parent="." unique_id=528261067 instance=ExtResource("7_ienac")]
+position = Vector2(2616, 40)
+
+[node name="BackgroungMusic" type="AudioStreamPlayer" parent="." unique_id=689128086]
+stream = ExtResource("8_5rrr5")
+autoplay = true
+
+[node name="MovingPlatformGroup3" parent="." unique_id=2084178886 instance=ExtResource("3_8rbpu")]
+position = Vector2(4337, 197)
+
+[node name="Marker2DEnd" parent="MovingPlatformGroup3" index="0" unique_id=1924528320]
+position = Vector2(550, 0)
+
+[node name="MovingPlatform" parent="MovingPlatformGroup3" index="2" unique_id=111907996]
+linear_speed = 350.0
+
+[node name="SpikePlatformGroupe" parent="." unique_id=244741309 instance=ExtResource("9_or7tv")]
+position = Vector2(-300, 197)
+
+[node name="MarkerSpike2DStart" parent="SpikePlatformGroupe" index="0" unique_id=1211362156]
+position = Vector2(5563, 0)
+
+[node name="MarkerSpike2DEnd" parent="SpikePlatformGroupe" index="1" unique_id=1548208747]
+position = Vector2(5553, -200)
+
+[node name="KillBlock" parent="SpikePlatformGroupe" index="2" unique_id=466464919]
+position = Vector2(5563, 0)
+
+[node name="Floor6" parent="." unique_id=664551055 instance=ExtResource("1_vsvp5")]
+position = Vector2(5643, 200)
+
+[node name="SpikePlatformGroupe2" parent="." unique_id=2025454540 instance=ExtResource("9_or7tv")]
+position = Vector2(6508, 200)
+
+[node name="KillBlock" parent="SpikePlatformGroupe2" index="2" unique_id=466464919]
+linear_speed = 0.0
+
+[node name="Floor7" parent="." unique_id=477024708 instance=ExtResource("10_133si")]
+position = Vector2(6127, 200)
+
+[node name="Floor8" parent="." unique_id=392761103 instance=ExtResource("10_133si")]
+position = Vector2(6888, 200)
+
+[node name="Floor9" parent="." unique_id=1558310904 instance=ExtResource("10_133si")]
+position = Vector2(7267, 200)
+
+[node name="Floor10" parent="." unique_id=318709300 instance=ExtResource("10_133si")]
+position = Vector2(7647, 200)
+
+[node name="Floor11" parent="." unique_id=1277736497 instance=ExtResource("10_133si")]
+position = Vector2(8077, 90)
+
+[node name="Floor12" parent="." unique_id=1722235646 instance=ExtResource("10_133si")]
+position = Vector2(8507, -20)
+
+[node name="EndCarrot" parent="." unique_id=843693216 instance=ExtResource("11_esopp")]
+position = Vector2(8908, -261)
+
+[node name="Hud" parent="." unique_id=802419181 instance=ExtResource("13_fhlu0")]
+
+[connection signal="end_game" from="EndCarrot" to="." method="_on_end_carrot_end_game"]
+
+[editable path="MovingPlatformGroup1"]
+[editable path="MovingPlatformGroup2"]
+[editable path="MovingPlatformGroup3"]
+[editable path="SpikePlatformGroupe"]
+[editable path="SpikePlatformGroupe2"]
