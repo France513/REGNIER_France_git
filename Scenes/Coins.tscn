@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bbl3j8qs0q5mf"]
+
+[ext_resource type="Script" uid="uid://8u6u0xj24qvf" path="res://Scenes/coins_pickup.gd" id="1_esttu"]
+[ext_resource type="Texture2D" uid="uid://nigauhcrm6qj" path="res://Assets/Images/Items/gold_1.png" id="2_voi1x"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 41.761227
+
+[node name="Coins" type="Area2D" unique_id=229981440]
+script = ExtResource("1_esttu")
+
+[node name="GoldenCoin" type="Sprite2D" parent="." unique_id=1327717787]
+texture = ExtResource("2_voi1x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=821819914]
+position = Vector2(-2, 1)
+shape = SubResource("CircleShape2D_g4v7s")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

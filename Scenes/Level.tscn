@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://c8eknqr4wa1oq"]
 
-[ext_resource type="Script" uid="uid://dgv3cuw77b362" path="res://Script/level.gd" id="1_b10nm"]
 [ext_resource type="PackedScene" uid="uid://d0ffy4k8euyig" path="res://Scenes/player2.tscn" id="1_fuudy"]
 [ext_resource type="PackedScene" uid="uid://jcr0xjjspfmg" path="res://Scenes/floor.tscn" id="1_vsvp5"]
 [ext_resource type="PackedScene" uid="uid://brek3p1suxw5k" path="res://Scenes/moving_platform_group.tscn" id="3_8rbpu"]
@@ -12,10 +11,10 @@
 [ext_resource type="PackedScene" uid="uid://ca64rovbluex0" path="res://Scenes/Spike_platform_groupe.tscn" id="9_or7tv"]
 [ext_resource type="PackedScene" uid="uid://3vlpbsuoxl48" path="res://Scenes/SnowFloor.tscn" id="10_133si"]
 [ext_resource type="PackedScene" uid="uid://cdco5rryco21i" path="res://Scenes/EndCarrot.tscn" id="11_esopp"]
+[ext_resource type="PackedScene" uid="uid://bbl3j8qs0q5mf" path="res://Scenes/Coins.tscn" id="13_bktio"]
 [ext_resource type="PackedScene" uid="uid://rcpcapn1px6b" path="res://Scenes/Hud.tscn" id="13_fhlu0"]
 
 [node name="Level" type="Node2D" unique_id=1763472531]
-script = ExtResource("1_b10nm")
 
 [node name="Player2" parent="." unique_id=246026359 instance=ExtResource("1_fuudy")]
 position = Vector2(-144, 104)
@@ -121,6 +120,9 @@ position = Vector2(8507, -20)
 position = Vector2(8908, -261)
 
 [node name="Hud" parent="." unique_id=802419181 instance=ExtResource("13_fhlu0")]
+
+[node name="Coins" parent="." unique_id=229981440 instance=ExtResource("13_bktio")]
+position = Vector2(637, 75)
 
 [connection signal="end_game" from="EndCarrot" to="." method="_on_end_carrot_end_game"]
 
