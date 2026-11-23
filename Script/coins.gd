@@ -40,5 +40,6 @@ func update_points() -> void:
 		CoinsType.GOLD:
 			points = 50
 
+
 func display_stats() -> void :
 	print("Nom : ", _name, " and points : ", points)

@@ -9,7 +9,7 @@ radius = 41.761227
 [node name="Coins" type="Area2D" unique_id=229981440]
 script = ExtResource("1_esttu")
 
-[node name="GoldenCoin" type="Sprite2D" parent="." unique_id=1327717787]
+[node name="CoinSprite" type="Sprite2D" parent="." unique_id=1327717787]
 texture = ExtResource("2_voi1x")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=821819914]
