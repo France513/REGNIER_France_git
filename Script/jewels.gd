@@ -42,3 +42,5 @@ func update_points() -> void:
 		JewelType.EMERAULD:
 			points = 50
 			
+func display_stats() -> void :
+	print("Nom : ", _name, " and points : ", points)

@@ -1,3 +1,18 @@
 [gd_scene format=3 uid="uid://8n0h4xb284xk"]
 
-[node name="Mushroom" type="Node2D" unique_id=1730351260]
+[ext_resource type="Script" uid="uid://cto7maovbmfcw" path="res://Script/jewels_pickup.gd" id="1_kpoyx"]
+[ext_resource type="Texture2D" uid="uid://b3lk1u6c3tnx5" path="res://Assets/Images/Items/particle_pink.png" id="2_3cpwe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 28.460499
+
+[node name="Jewels" type="Area2D" unique_id=1272371858]
+script = ExtResource("1_kpoyx")
+
+[node name="JewelSprite" type="Sprite2D" parent="." unique_id=190196183]
+texture = ExtResource("2_3cpwe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=483298524]
+shape = SubResource("CircleShape2D_g4v7s")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

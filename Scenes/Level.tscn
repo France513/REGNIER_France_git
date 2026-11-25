@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://cdco5rryco21i" path="res://Scenes/EndCarrot.tscn" id="11_esopp"]
 [ext_resource type="PackedScene" uid="uid://bbl3j8qs0q5mf" path="res://Scenes/Coins.tscn" id="13_bktio"]
 [ext_resource type="PackedScene" uid="uid://rcpcapn1px6b" path="res://Scenes/Hud.tscn" id="13_fhlu0"]
+[ext_resource type="PackedScene" uid="uid://8n0h4xb284xk" path="res://Scenes/jewels.tscn" id="15_nrlyp"]
 
 [node name="Level" type="Node2D" unique_id=1763472531]
 script = ExtResource("1_b10nm")
@@ -119,13 +120,23 @@ position = Vector2(8077, 100)
 position = Vector2(8507, 0)
 
 [node name="EndCarrot" parent="." unique_id=843693216 instance=ExtResource("11_esopp")]
-position = Vector2(8902, -292)
+position = Vector2(3408, 3)
 
 [node name="Hud" parent="." unique_id=802419181 instance=ExtResource("13_fhlu0")]
 
 [node name="Coins" parent="." unique_id=229981440 instance=ExtResource("13_bktio")]
 position = Vector2(641, 132)
 coin_type = 0
+
+[node name="Coins2" parent="." unique_id=1785386007 instance=ExtResource("13_bktio")]
+
+[node name="Jewels" parent="." unique_id=1272371858 instance=ExtResource("15_nrlyp")]
+position = Vector2(1440, -21)
+jewel_type = 1
+
+[node name="Jewels2" parent="." unique_id=209094234 instance=ExtResource("15_nrlyp")]
+position = Vector2(2602, -262)
+jewel_type = 2
 
 [connection signal="end_game" from="EndCarrot" to="." method="_on_end_carrot_end_game"]
 

@@ -21,7 +21,8 @@ func _process(delta: float) -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if (body.name == "Player2") :
-		print("A Gagné ", coin.points)
+		GameManager.score += coin.points
+		print("Score Total :  ", GameManager.score)
 		self.queue_free()
 
 func texture_coins() -> void:
