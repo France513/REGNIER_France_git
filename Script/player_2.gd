@@ -3,6 +3,7 @@ extends CharacterBody2D
 
 var SPEED = 500.0 #vitesse du personnage
 var screen_size #taille de la fenetre de jeu 
+@export var acceleration : float = 0.3
 
 const JUMP_VELOCITY = -450.0
 
@@ -30,7 +31,7 @@ func _physics_process(delta: float) -> void:
 	# Donc si on on a velocity.x = 0 x 500 = 0 -> on avance pas
 	var direction := Input.get_axis("move_left", "move_right")
 	if direction:
-		velocity.x = direction * SPEED 
+		velocity.x = lerp(velocity.x, direction * SPEED, acceleration)
 		if is_on_floor():
 			$AnimatedSprite2D.play("walk")
 	else:

@@ -23,6 +23,8 @@ func _on_body_entered(body: Node2D) -> void:
 	if (body.name == "Player2") :
 		GameManager.score += jewel.points
 		print("Score Total :  ", GameManager.score)
+		GameManager.collect_item(jewel._name)
+		print(GameManager.collected_items)
 		self.queue_free()
 
 func texture_jewels() -> void:

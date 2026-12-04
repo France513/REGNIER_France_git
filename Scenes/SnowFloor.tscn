@@ -9,7 +9,7 @@ size = Vector2(377.5, 93.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(373, 39)
 
-[node name="Floor" type="StaticBody2D" unique_id=623846022]
+[node name="SnowFloor" type="StaticBody2D" unique_id=623846022]
 script = ExtResource("1_r12yy")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=346600749]

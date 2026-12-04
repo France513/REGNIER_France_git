@@ -12,6 +12,7 @@ height = 102.0
 script = ExtResource("1_how30")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1900564652]
+light_mask = 2
 position = Vector2(1.0000011, 1.999999)
 scale = Vector2(0.94871795, 1.1714284)
 texture = ExtResource("1_p0etx")

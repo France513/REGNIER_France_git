@@ -13,7 +13,6 @@ func _ready() -> void:
 	coin.display_stats()
 	texture_coins()
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
@@ -23,6 +22,8 @@ func _on_body_entered(body: Node2D) -> void:
 	if (body.name == "Player2") :
 		GameManager.score += coin.points
 		print("Score Total :  ", GameManager.score)
+		GameManager.collect_item(coin._name)
+		print(GameManager.collected_items)
 		self.queue_free()
 
 func texture_coins() -> void:

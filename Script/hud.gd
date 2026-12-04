@@ -2,7 +2,6 @@ extends CanvasLayer
 
 var counter : int = 0
 
-@onready var label_clic : Label = $Node/Coins
 
 #Notifies 'main' node that the button has been pressed
 signal start_game
