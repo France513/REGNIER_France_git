@@ -13,7 +13,6 @@
 [ext_resource type="PackedScene" uid="uid://3vlpbsuoxl48" path="res://Scenes/SnowFloor.tscn" id="10_133si"]
 [ext_resource type="PackedScene" uid="uid://cdco5rryco21i" path="res://Scenes/EndCarrot.tscn" id="11_esopp"]
 [ext_resource type="PackedScene" uid="uid://bbl3j8qs0q5mf" path="res://Scenes/Coins.tscn" id="13_bktio"]
-[ext_resource type="PackedScene" uid="uid://rcpcapn1px6b" path="res://Scenes/Hud.tscn" id="13_fhlu0"]
 [ext_resource type="PackedScene" uid="uid://8n0h4xb284xk" path="res://Scenes/jewels.tscn" id="15_nrlyp"]
 
 [node name="Level" type="Node2D" unique_id=1763472531]
@@ -121,8 +120,6 @@ position = Vector2(8507, 0)
 
 [node name="EndCarrot" parent="." unique_id=843693216 instance=ExtResource("11_esopp")]
 position = Vector2(1826, 53)
-
-[node name="Hud" parent="." unique_id=802419181 instance=ExtResource("13_fhlu0")]
 
 [node name="Coins" parent="." unique_id=229981440 instance=ExtResource("13_bktio")]
 position = Vector2(1581, 1)
