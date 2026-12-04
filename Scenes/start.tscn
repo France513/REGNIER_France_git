@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://c6ge0lwdw37pk"]
+
+[ext_resource type="Texture2D" uid="uid://bt1a3ifjdc815" path="res://Assets/Images/TitleScene/titlescrren.jpg" id="1_3bxa3"]
+[ext_resource type="Texture2D" uid="uid://dmam1pqi432cv" path="res://Assets/Images/TitleScene/startpng.png" id="2_lb6bl"]
+[ext_resource type="Script" uid="uid://b3bxplbyif2tq" path="res://Script/start_button.gd" id="3_rk01k"]
+[ext_resource type="Texture2D" uid="uid://b7qe8qw3r2hmg" path="res://Assets/Images/TitleScene/creditpng.png" id="4_o3wvq"]
+[ext_resource type="Script" uid="uid://cmw5iummb0f4p" path="res://Script/credit_button.gd" id="5_rk01k"]
+
+[node name="TitleScene" type="Control" unique_id=1554533037]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=111138786]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_3bxa3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1340536086]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -288.0
+offset_top = -364.0
+offset_right = 119.0
+offset_bottom = -17.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("2_lb6bl")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("3_rk01k")
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=810777996]
+layout_mode = 0
+offset_left = 803.0
+offset_top = 451.0
+offset_right = 1089.0
+offset_bottom = 626.0
+texture_normal = ExtResource("4_o3wvq")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("5_rk01k")
+
+[connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]
+[connection signal="pressed" from="TextureButton2" to="TextureButton2" method="_on_pressed"]

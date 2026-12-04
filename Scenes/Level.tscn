@@ -6,7 +6,6 @@
 [ext_resource type="PackedScene" uid="uid://brek3p1suxw5k" path="res://Scenes/moving_platform_group.tscn" id="3_8rbpu"]
 [ext_resource type="PackedScene" uid="uid://d2eunnsep38to" path="res://Scenes/Background.tscn" id="4_fuudy"]
 [ext_resource type="PackedScene" uid="uid://dbkpnqmc130pf" path="res://Scenes/DeathZone.tscn" id="5_xylue"]
-[ext_resource type="PackedScene" uid="uid://7ibfn0wupxsc" path="res://Scenes/Spike.tscn" id="6_tj5wv"]
 [ext_resource type="PackedScene" uid="uid://pvjnob6x77cq" path="res://Scenes/Block.tscn" id="7_ienac"]
 [ext_resource type="AudioStream" uid="uid://duvpxygv8pqlf" path="res://Assets/Sounds/Project_36.wav" id="8_5rrr5"]
 [ext_resource type="PackedScene" uid="uid://ca64rovbluex0" path="res://Scenes/Spike_platform_groupe.tscn" id="9_or7tv"]
@@ -60,9 +59,6 @@ position = Vector2(2384, -458)
 [node name="DeathZone" parent="." unique_id=500457887 instance=ExtResource("5_xylue")]
 position = Vector2(-896, 662)
 
-[node name="Spike" parent="." unique_id=1856351582 instance=ExtResource("6_tj5wv")]
-position = Vector2(2632, 200)
-
 [node name="Block" parent="." unique_id=528261067 instance=ExtResource("7_ienac")]
 position = Vector2(2616, 40)
 
@@ -100,49 +96,100 @@ position = Vector2(6508, 200)
 [node name="KillBlock" parent="SpikePlatformGroupe2" index="2" unique_id=466464919]
 linear_speed = 0.0
 
-[node name="Floor7" parent="." unique_id=477024708 instance=ExtResource("10_133si")]
+[node name="SnowFloor1" parent="." unique_id=477024708 instance=ExtResource("10_133si")]
 position = Vector2(6127, 200)
 
-[node name="Floor8" parent="." unique_id=392761103 instance=ExtResource("10_133si")]
+[node name="SnowFloor2" parent="." unique_id=392761103 instance=ExtResource("10_133si")]
 position = Vector2(6888, 200)
 
-[node name="Floor9" parent="." unique_id=1558310904 instance=ExtResource("10_133si")]
+[node name="SnowFloor3" parent="." unique_id=1558310904 instance=ExtResource("10_133si")]
 position = Vector2(7267, 200)
 
-[node name="Floor10" parent="." unique_id=318709300 instance=ExtResource("10_133si")]
+[node name="SnowFloor4" parent="." unique_id=318709300 instance=ExtResource("10_133si")]
 position = Vector2(7647, 200)
 
-[node name="Floor11" parent="." unique_id=1277736497 instance=ExtResource("10_133si")]
-position = Vector2(8077, 100)
+[node name="SnowFloor5" parent="." unique_id=1277736497 instance=ExtResource("10_133si")]
+position = Vector2(8056, 126)
 
-[node name="Floor12" parent="." unique_id=1722235646 instance=ExtResource("10_133si")]
-position = Vector2(8507, 0)
+[node name="SnowFloor6" parent="." unique_id=1722235646 instance=ExtResource("10_133si")]
+position = Vector2(8466, 42)
 
 [node name="EndCarrot" parent="." unique_id=843693216 instance=ExtResource("11_esopp")]
-position = Vector2(1826, 53)
+position = Vector2(10313, 172)
 
 [node name="Coins" parent="." unique_id=229981440 instance=ExtResource("13_bktio")]
-position = Vector2(1581, 1)
-coin_type = 0
+position = Vector2(1882, -315)
+coin_type = 1
 
 [node name="Coins2" parent="." unique_id=1785386007 instance=ExtResource("13_bktio")]
-position = Vector2(3852, 13)
+position = Vector2(4078, 46)
+coin_type = 0
 
 [node name="Jewels" parent="." unique_id=1272371858 instance=ExtResource("15_nrlyp")]
-position = Vector2(1440, -21)
+position = Vector2(1117, -218)
 jewel_type = 1
 
 [node name="Jewels2" parent="." unique_id=209094234 instance=ExtResource("15_nrlyp")]
-position = Vector2(2602, -262)
+position = Vector2(2618, -121)
 jewel_type = 2
 
 [node name="Jewels3" parent="." unique_id=232323303 instance=ExtResource("15_nrlyp")]
 position = Vector2(6503, -18)
-jewel_type = 2
 
 [node name="Coins3" parent="." unique_id=1977638719 instance=ExtResource("13_bktio")]
-position = Vector2(7494, 53)
+position = Vector2(7011, 91)
 coin_type = 0
+
+[node name="Jewels4" parent="." unique_id=1567971342 instance=ExtResource("15_nrlyp")]
+position = Vector2(5256, -12)
+jewel_type = 2
+
+[node name="Jewels5" parent="." unique_id=1459281537 instance=ExtResource("15_nrlyp")]
+position = Vector2(8080, -142)
+
+[node name="Coins4" parent="." unique_id=650476440 instance=ExtResource("13_bktio")]
+position = Vector2(7749, -51)
+coin_type = 0
+
+[node name="SnowFloor10" parent="." unique_id=535839523 instance=ExtResource("10_133si")]
+position = Vector2(8974, -53)
+
+[node name="SnowFloor" parent="." unique_id=80580218 instance=ExtResource("10_133si")]
+position = Vector2(9395, -150)
+
+[node name="Coins5" parent="." unique_id=1018266371 instance=ExtResource("13_bktio")]
+position = Vector2(9979, -280)
+coin_type = 1
+
+[node name="Coins6" parent="." unique_id=312488036 instance=ExtResource("13_bktio")]
+position = Vector2(8845, 131)
+
+[node name="MovingPlatformGroup5" parent="." unique_id=576322945 instance=ExtResource("3_8rbpu")]
+position = Vector2(9979, -31)
+
+[node name="Marker2DEnd" parent="MovingPlatformGroup5" index="0" unique_id=1924528320]
+position = Vector2(-443, 52)
+
+[node name="Marker2DStart" parent="MovingPlatformGroup5" index="1" unique_id=650317079]
+position = Vector2(0, 52)
+
+[node name="MovingPlatform" parent="MovingPlatformGroup5" index="2" unique_id=111907996]
+position = Vector2(3, 52)
+
+[node name="SpikePlatformGroupe3" parent="." unique_id=1504595687 instance=ExtResource("9_or7tv")]
+position = Vector2(2631, 199)
+
+[node name="MarkerSpike2DEnd" parent="SpikePlatformGroupe3" index="1" unique_id=1548208747]
+position = Vector2(1, 100)
+
+[node name="MovingPlatformGroup4" parent="." unique_id=1911149088 instance=ExtResource("3_8rbpu")]
+position = Vector2(9165, 285)
+
+[node name="Marker2DEnd" parent="MovingPlatformGroup4" index="0" unique_id=1924528320]
+position = Vector2(-400, 0)
+
+[node name="Marker2DStart" parent="MovingPlatformGroup4" index="1" unique_id=650317079]
+position = Vector2(800, 0)
 
 [connection signal="end_game" from="EndCarrot" to="." method="_on_end_carrot_end_game"]
 
@@ -151,3 +198,6 @@ coin_type = 0
 [editable path="MovingPlatformGroup3"]
 [editable path="SpikePlatformGroupe"]
 [editable path="SpikePlatformGroupe2"]
+[editable path="MovingPlatformGroup5"]
+[editable path="SpikePlatformGroupe3"]
+[editable path="MovingPlatformGroup4"]

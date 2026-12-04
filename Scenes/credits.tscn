@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://3c8et26c2lx6"]
+
+[ext_resource type="Texture2D" uid="uid://cvqdoq1gt1pbj" path="res://Assets/Images/TitleScene/bgcredits.png" id="1_r18jl"]
+[ext_resource type="Texture2D" uid="uid://bfu6v6x204cuw" path="res://Assets/Images/TitleScene/return.png" id="2_gryuy"]
+[ext_resource type="Script" uid="uid://dcbeahjvveij7" path="res://Script/return_button.gd" id="3_ccovl"]
+
+[node name="Credits" type="Control" unique_id=1754179201]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BG" type="TextureRect" parent="." unique_id=844707241]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.030000001
+anchor_right = 1.036
+anchor_bottom = 1.0
+offset_top = 19.44
+offset_right = -41.472046
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_r18jl")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=1534235558]
+layout_mode = 0
+offset_left = -281.0
+offset_top = 289.0
+offset_right = 494.0
+offset_bottom = 893.0
+texture_normal = ExtResource("2_gryuy")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("3_ccovl")
+
+[connection signal="pressed" from="TextureButton2" to="TextureButton2" method="_on_pressed"]

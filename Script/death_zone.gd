@@ -15,5 +15,5 @@ func _on_body_entered(body: Node2D) -> void:
 	if (body.name == "Player2") :
 		print("Le lapin est mort")
 		#Exécute une opération plus tard lorsque le traitement en cours est terminé
-		get_tree().call_deferred("reload_current_scene")
+		get_tree().change_scene_to_file("res://Scenes/GameOver.tscn")
 	

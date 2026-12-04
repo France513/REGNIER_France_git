@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://ci7ymuhqj1yw3"]
+
+[ext_resource type="Texture2D" uid="uid://q3enl2olrb0k" path="res://Assets/Images/TitleScene/gameOver.png" id="1_ktc4i"]
+[ext_resource type="Texture2D" uid="uid://2svewcvug4q4" path="res://Assets/Images/TitleScene/restart.png" id="2_uib17"]
+[ext_resource type="Script" uid="uid://ttcrccr7n2ms" path="res://Script/restart.gd" id="3_rdiyk"]
+
+[node name="GameOver" type="Control" unique_id=139032611]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=93704616]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ktc4i")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=451798057]
+layout_mode = 0
+offset_left = 644.0
+offset_top = 402.0
+offset_right = 1144.0
+offset_bottom = 708.0
+texture_normal = ExtResource("2_uib17")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("3_rdiyk")
+
+[connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]

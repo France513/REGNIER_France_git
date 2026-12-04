@@ -7,7 +7,7 @@
 size = Vector2(377.5, 93.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
-size = Vector2(373, 39)
+size = Vector2(383, 39)
 
 [node name="SnowFloor" type="StaticBody2D" unique_id=623846022]
 script = ExtResource("1_r12yy")
@@ -21,7 +21,7 @@ shape = SubResource("RectangleShape2D_g4v7s")
 [node name="SnowArea2D" type="Area2D" parent="." unique_id=1202237793]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="SnowArea2D" unique_id=700358235]
-position = Vector2(-1, -30)
+position = Vector2(0.5, -30)
 shape = SubResource("RectangleShape2D_yf5fn")
 
 [connection signal="body_entered" from="SnowArea2D" to="." method="_on_snow_area_2d_body_entered"]
